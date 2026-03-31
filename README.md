@@ -3,6 +3,6 @@
 Nix flake + Direnv + CMake.
 
 ``` shell
-nix flake lock
+direnv allow
 cmake --build build
 ```
